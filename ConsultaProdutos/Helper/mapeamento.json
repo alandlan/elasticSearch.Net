@@ -1,0 +1,1021 @@
+{
+  "cliente": {
+    "mappings": {
+      "properties": {
+        "available": {
+          "type": "boolean"
+        },
+        "boxDamaged": {
+          "type": "boolean"
+        },
+        "brand": {
+          "type": "text",
+          "fields": {
+            "keyword": {
+              "type": "keyword",
+              "ignore_above": 256
+            }
+          }
+        },
+        "calculaPontosParceiro": {
+          "type": "boolean"
+        },
+        "calculatedMin": {
+          "type": "long"
+        },
+        "calculatedMinimumValue": {
+          "type": "long"
+        },
+        "campaignId": {
+          "type": "keyword"
+        },
+        "categories": {
+          "properties": {
+            "externalId": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "id": {
+              "type": "long"
+            },
+            "name": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "position": {
+              "type": "long"
+            },
+            "segmentId": {
+              "type": "long"
+            }
+          }
+        },
+        "categoriesText": {
+          "type": "text"
+        },
+        "cessionShipmentValue": {
+          "type": "float"
+        },
+        "cessionValue": {
+          "type": "float"
+        },
+        "customService": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "text",
+          "fields": {
+            "keyword": {
+              "type": "keyword",
+              "ignore_above": 256
+            }
+          }
+        },
+        "ean": {
+          "type": "text",
+          "fields": {
+            "keyword": {
+              "type": "keyword",
+              "ignore_above": 256
+            }
+          }
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "exibirEstoqueRestanteMarketplace": {
+          "type": "boolean"
+        },
+        "exibirPrecoApenasUsuarioLogado": {
+          "type": "boolean"
+        },
+        "features": {
+          "type": "nested",
+          "properties": {
+            "description": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "enableSelectOption": {
+              "type": "boolean"
+            },
+            "featureId": {
+              "type": "long"
+            },
+            "featureName": {
+              "type": "keyword"
+            },
+            "featureOder": {
+              "type": "integer"
+            },
+            "typeId": {
+              "type": "integer"
+            },
+            "value": {
+              "type": "keyword"
+            },
+            "valueOrder": {
+              "type": "integer"
+            },
+            "valueType": {
+              "type": "integer"
+            }
+          }
+        },
+        "finalProductId": {
+          "type": "integer"
+        },
+        "fullDescription": {
+          "type": "text"
+        },
+        "groupProductId": {
+          "type": "long"
+        },
+        "hasFeatures": {
+          "type": "boolean"
+        },
+        "hasInterstateTax": {
+          "type": "boolean"
+        },
+        "hasRelatedProducts": {
+          "type": "boolean"
+        },
+        "hideShippingTime": {
+          "type": "boolean"
+        },
+        "id": {
+          "type": "keyword"
+        },
+        "idSegment": {
+          "type": "integer"
+        },
+        "imageUrl": {
+          "type": "keyword"
+        },
+        "indexDate": {
+          "type": "date"
+        },
+        "industriaId": {
+          "type": "long"
+        },
+        "isAnnualPeriod": {
+          "type": "boolean"
+        },
+        "isBudget": {
+          "type": "boolean"
+        },
+        "isCalculated": {
+          "type": "boolean"
+        },
+        "isCustomizable": {
+          "type": "boolean"
+        },
+        "isFeatured": {
+          "type": "boolean"
+        },
+        "isOnlyComboProduct": {
+          "type": "boolean"
+        },
+        "isProductPersonization": {
+          "type": "boolean"
+        },
+        "isPromotion": {
+          "type": "boolean"
+        },
+        "iva": {
+          "type": "float"
+        },
+        "mainCatalogueId": {
+          "type": "integer"
+        },
+        "mainCatalogueName": {
+          "type": "keyword"
+        },
+        "manufacturerId": {
+          "type": "integer"
+        },
+        "manufacturerName": {
+          "type": "keyword"
+        },
+        "marcaId": {
+          "type": "long"
+        },
+        "marketplaceBeforeSellPrice": {
+          "type": "float"
+        },
+        "marketplaceCategories": {
+          "type": "nested",
+          "properties": {
+            "externalId": {
+              "type": "keyword"
+            },
+            "id": {
+              "type": "integer"
+            },
+            "name": {
+              "type": "keyword"
+            },
+            "position": {
+              "type": "integer"
+            },
+            "segmentId": {
+              "type": "integer"
+            }
+          }
+        },
+        "marketplaceOriginalSellPrice": {
+          "type": "float"
+        },
+        "marketplaceOriginalSellPriceBankSlip": {
+          "type": "float"
+        },
+        "marketplaceOriginalSellPricePix": {
+          "type": "float"
+        },
+        "marketplaceProductId": {
+          "type": "integer"
+        },
+        "marketplaceProductTypeId": {
+          "type": "long"
+        },
+        "marketplaceSupplierId": {
+          "type": "integer"
+        },
+        "marketplaceSupplierImageUrl": {
+          "type": "keyword"
+        },
+        "marketplaceSupplierName": {
+          "type": "keyword"
+        },
+        "marketplaceSupplierProductId": {
+          "type": "integer"
+        },
+        "metadata": {
+          "properties": {
+            "key": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "value": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "visible": {
+              "type": "boolean"
+            }
+          }
+        },
+        "multiplusConversionFactor": {
+          "type": "float"
+        },
+        "name": {
+          "type": "text",
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          }
+        },
+        "notShowPrice": {
+          "type": "boolean"
+        },
+        "notShowServiceFields": {
+          "type": "boolean"
+        },
+        "orderLimitByPeriodDays": {
+          "type": "long"
+        },
+        "orderLimitByPeriodQty": {
+          "type": "long"
+        },
+        "orderLimitQtyByDay": {
+          "type": "long"
+        },
+        "parentName": {
+          "type": "text"
+        },
+        "percentageDiscount": {
+          "type": "long"
+        },
+        "pictures": {
+          "type": "keyword"
+        },
+        "pointConversionFactor": {
+          "type": "float"
+        },
+        "pointProductFactor": {
+          "type": "float"
+        },
+        "price": {
+          "type": "float"
+        },
+        "productId": {
+          "type": "integer"
+        },
+        "productOption": {
+          "type": "text",
+          "fields": {
+            "keyword": {
+              "type": "keyword",
+              "ignore_above": 256
+            }
+          }
+        },
+        "productOptionType": {
+          "type": "text",
+          "fields": {
+            "keyword": {
+              "type": "keyword",
+              "ignore_above": 256
+            }
+          }
+        },
+        "productOptionTypeDescription": {
+          "type": "text",
+          "fields": {
+            "keyword": {
+              "type": "keyword",
+              "ignore_above": 256
+            }
+          }
+        },
+        "productPersonizationDecimal": {
+          "type": "long"
+        },
+        "productPersonizationLen": {
+          "type": "long"
+        },
+        "productType": {
+          "type": "keyword"
+        },
+        "qtdCustomService": {
+          "type": "long"
+        },
+        "quantidadeEstoque": {
+          "type": "long"
+        },
+        "quantidadeExibicaoEstoqueRestante": {
+          "type": "long"
+        },
+        "quantidadeItensEmbalagem": {
+          "type": "long"
+        },
+        "ratings": {
+          "type": "integer"
+        },
+        "relatedProducts": {
+          "type": "nested",
+          "properties": {
+            "available": {
+              "type": "boolean"
+            },
+            "boxDamaged": {
+              "type": "boolean"
+            },
+            "brand": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "calculaPontosParceiro": {
+              "type": "boolean"
+            },
+            "calculatedMin": {
+              "type": "long"
+            },
+            "calculatedMinimumValue": {
+              "type": "long"
+            },
+            "campaignId": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "categories": {
+              "properties": {
+                "externalId": {
+                  "type": "text",
+                  "fields": {
+                    "keyword": {
+                      "type": "keyword",
+                      "ignore_above": 256
+                    }
+                  }
+                },
+                "id": {
+                  "type": "long"
+                },
+                "name": {
+                  "type": "text",
+                  "fields": {
+                    "keyword": {
+                      "type": "keyword",
+                      "ignore_above": 256
+                    }
+                  }
+                },
+                "position": {
+                  "type": "long"
+                },
+                "segmentId": {
+                  "type": "long"
+                }
+              }
+            },
+            "categoriesText": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "cessionShipmentValue": {
+              "type": "float"
+            },
+            "cessionValue": {
+              "type": "float"
+            },
+            "customService": {
+              "type": "boolean"
+            },
+            "description": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "ean": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "enabled": {
+              "type": "boolean"
+            },
+            "exibirEstoqueRestanteMarketplace": {
+              "type": "boolean"
+            },
+            "exibirPrecoApenasUsuarioLogado": {
+              "type": "boolean"
+            },
+            "features": {
+              "properties": {
+                "enableSelectOption": {
+                  "type": "boolean"
+                },
+                "featureId": {
+                  "type": "long"
+                },
+                "featureName": {
+                  "type": "text",
+                  "fields": {
+                    "keyword": {
+                      "type": "keyword",
+                      "ignore_above": 256
+                    }
+                  }
+                },
+                "featureOder": {
+                  "type": "long"
+                },
+                "typeId": {
+                  "type": "long"
+                },
+                "value": {
+                  "type": "text",
+                  "fields": {
+                    "keyword": {
+                      "type": "keyword",
+                      "ignore_above": 256
+                    }
+                  }
+                },
+                "valueOrder": {
+                  "type": "long"
+                },
+                "valueType": {
+                  "type": "long"
+                }
+              }
+            },
+            "finalProductId": {
+              "type": "long"
+            },
+            "fullDescription": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "groupProductId": {
+              "type": "long"
+            },
+            "hasFeatures": {
+              "type": "boolean"
+            },
+            "hasInterstateTax": {
+              "type": "boolean"
+            },
+            "hasRelatedProducts": {
+              "type": "boolean"
+            },
+            "hideShippingTime": {
+              "type": "boolean"
+            },
+            "id": {
+              "type": "keyword"
+            },
+            "idSegment": {
+              "type": "long"
+            },
+            "imageUrl": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "indexDate": {
+              "type": "date"
+            },
+            "industriaId": {
+              "type": "long"
+            },
+            "isAnnualPeriod": {
+              "type": "boolean"
+            },
+            "isBudget": {
+              "type": "boolean"
+            },
+            "isCalculated": {
+              "type": "boolean"
+            },
+            "isCustomizable": {
+              "type": "boolean"
+            },
+            "isFeatured": {
+              "type": "boolean"
+            },
+            "isOnlyComboProduct": {
+              "type": "boolean"
+            },
+            "isProductPersonization": {
+              "type": "boolean"
+            },
+            "isPromotion": {
+              "type": "boolean"
+            },
+            "iva": {
+              "type": "float"
+            },
+            "mainCatalogueId": {
+              "type": "long"
+            },
+            "mainCatalogueName": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "manufacturerId": {
+              "type": "long"
+            },
+            "manufacturerName": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "marcaId": {
+              "type": "long"
+            },
+            "marketplaceBeforeSellPrice": {
+              "type": "float"
+            },
+            "marketplaceCategories": {
+              "properties": {
+                "externalId": {
+                  "type": "text",
+                  "fields": {
+                    "keyword": {
+                      "type": "keyword",
+                      "ignore_above": 256
+                    }
+                  }
+                },
+                "id": {
+                  "type": "long"
+                },
+                "name": {
+                  "type": "text",
+                  "fields": {
+                    "keyword": {
+                      "type": "keyword",
+                      "ignore_above": 256
+                    }
+                  }
+                },
+                "position": {
+                  "type": "long"
+                },
+                "segmentId": {
+                  "type": "long"
+                }
+              }
+            },
+            "marketplaceOriginalSellPrice": {
+              "type": "float"
+            },
+            "marketplaceOriginalSellPriceBankSlip": {
+              "type": "float"
+            },
+            "marketplaceOriginalSellPricePix": {
+              "type": "float"
+            },
+            "marketplaceProductId": {
+              "type": "long"
+            },
+            "marketplaceProductTypeId": {
+              "type": "long"
+            },
+            "marketplaceSupplierId": {
+              "type": "long"
+            },
+            "marketplaceSupplierImageUrl": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "marketplaceSupplierName": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "marketplaceSupplierProductId": {
+              "type": "long"
+            },
+            "metadata": {
+              "properties": {
+                "key": {
+                  "type": "text",
+                  "fields": {
+                    "keyword": {
+                      "type": "keyword",
+                      "ignore_above": 256
+                    }
+                  }
+                },
+                "value": {
+                  "type": "text",
+                  "fields": {
+                    "keyword": {
+                      "type": "keyword",
+                      "ignore_above": 256
+                    }
+                  }
+                },
+                "visible": {
+                  "type": "boolean"
+                }
+              }
+            },
+            "multiplusConversionFactor": {
+              "type": "float"
+            },
+            "name": {
+              "type": "text"
+            },
+            "notShowPrice": {
+              "type": "boolean"
+            },
+            "notShowServiceFields": {
+              "type": "boolean"
+            },
+            "orderLimitByPeriodDays": {
+              "type": "long"
+            },
+            "orderLimitByPeriodQty": {
+              "type": "long"
+            },
+            "orderLimitQtyByDay": {
+              "type": "long"
+            },
+            "percentageDiscount": {
+              "type": "long"
+            },
+            "pointConversionFactor": {
+              "type": "float"
+            },
+            "pointProductFactor": {
+              "type": "float"
+            },
+            "price": {
+              "type": "float"
+            },
+            "productId": {
+              "type": "long"
+            },
+            "productOption": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "productOptionType": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "productOptionTypeDescription": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "productPersonizationDecimal": {
+              "type": "long"
+            },
+            "productPersonizationLen": {
+              "type": "long"
+            },
+            "productType": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "qtdCustomService": {
+              "type": "long"
+            },
+            "quantidadeEstoque": {
+              "type": "long"
+            },
+            "quantidadeExibicaoEstoqueRestante": {
+              "type": "long"
+            },
+            "quantidadeItensEmbalagem": {
+              "type": "long"
+            },
+            "ratings": {
+              "type": "long"
+            },
+            "removeQuestionsAnswers": {
+              "type": "boolean"
+            },
+            "requerMaioridade": {
+              "type": "boolean"
+            },
+            "score": {
+              "type": "long"
+            },
+            "scoreBefore": {
+              "type": "long"
+            },
+            "searchPrice": {
+              "type": "float"
+            },
+            "searchScore": {
+              "type": "long"
+            },
+            "sellPriceBefore": {
+              "type": "float"
+            },
+            "sellPriceBoleto": {
+              "type": "float"
+            },
+            "sellPricePix": {
+              "type": "float"
+            },
+            "servicoExibirTermo": {
+              "type": "boolean"
+            },
+            "servicoPorPeriodo": {
+              "type": "boolean"
+            },
+            "shortDescription": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "showProductVariable": {
+              "type": "boolean"
+            },
+            "sku": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "soldQuantity": {
+              "type": "long"
+            },
+            "starRating": {
+              "type": "long"
+            },
+            "starRatingFloat": {
+              "type": "float"
+            },
+            "statusId": {
+              "type": "long"
+            },
+            "stockQuantity": {
+              "type": "long"
+            },
+            "supplierId": {
+              "type": "long"
+            },
+            "tags": {
+              "type": "text",
+              "fields": {
+                "keyword": {
+                  "type": "keyword",
+                  "ignore_above": 256
+                }
+              }
+            },
+            "tamanhoTipoId": {
+              "type": "long"
+            },
+            "tamanhoValor": {
+              "type": "float"
+            },
+            "tipoCaracteristicaId": {
+              "type": "long"
+            },
+            "typeLogistic": {
+              "type": "long"
+            },
+            "viewsQuantity": {
+              "type": "long"
+            },
+            "visibleOnSearch": {
+              "type": "boolean"
+            }
+          }
+        },
+        "removeQuestionsAnswers": {
+          "type": "boolean"
+        },
+        "requerMaioridade": {
+          "type": "boolean"
+        },
+        "score": {
+          "type": "integer"
+        },
+        "scoreBefore": {
+          "type": "integer"
+        },
+        "searchPrice": {
+          "type": "float"
+        },
+        "searchScore": {
+          "type": "long"
+        },
+        "sellPriceBefore": {
+          "type": "float"
+        },
+        "sellPriceBoleto": {
+          "type": "float"
+        },
+        "sellPricePix": {
+          "type": "float"
+        },
+        "servicoExibirTermo": {
+          "type": "boolean"
+        },
+        "servicoPorPeriodo": {
+          "type": "boolean"
+        },
+        "shortDescription": {
+          "type": "text"
+        },
+        "showProductVariable": {
+          "type": "boolean"
+        },
+        "sku": {
+          "type": "keyword"
+        },
+        "soldQuantity": {
+          "type": "integer"
+        },
+        "starRating": {
+          "type": "integer"
+        },
+        "starRatingFloat": {
+          "type": "float"
+        },
+        "statusId": {
+          "type": "integer"
+        },
+        "stockQuantity": {
+          "type": "integer"
+        },
+        "supplierId": {
+          "type": "long"
+        },
+        "tags": {
+          "type": "text"
+        },
+        "tamanhoTipoId": {
+          "type": "long"
+        },
+        "tamanhoValor": {
+          "type": "float"
+        },
+        "tipoCaracteristicaId": {
+          "type": "long"
+        },
+        "typeLogistic": {
+          "type": "integer"
+        },
+        "viewsQuantity": {
+          "type": "long"
+        },
+        "visibleOnSearch": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}
